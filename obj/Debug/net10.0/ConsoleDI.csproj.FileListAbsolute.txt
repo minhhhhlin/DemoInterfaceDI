@@ -1,0 +1,14 @@
+D:\CS\ConsoleApp5\ConsoleDI\bin\Debug\net10.0\ConsoleDI.exe
+D:\CS\ConsoleApp5\ConsoleDI\bin\Debug\net10.0\ConsoleDI.deps.json
+D:\CS\ConsoleApp5\ConsoleDI\bin\Debug\net10.0\ConsoleDI.runtimeconfig.json
+D:\CS\ConsoleApp5\ConsoleDI\bin\Debug\net10.0\ConsoleDI.dll
+D:\CS\ConsoleApp5\ConsoleDI\bin\Debug\net10.0\ConsoleDI.pdb
+D:\CS\ConsoleApp5\ConsoleDI\obj\Debug\net10.0\ConsoleDI.GeneratedMSBuildEditorConfig.editorconfig
+D:\CS\ConsoleApp5\ConsoleDI\obj\Debug\net10.0\ConsoleDI.AssemblyInfoInputs.cache
+D:\CS\ConsoleApp5\ConsoleDI\obj\Debug\net10.0\ConsoleDI.AssemblyInfo.cs
+D:\CS\ConsoleApp5\ConsoleDI\obj\Debug\net10.0\ConsoleDI.csproj.CoreCompileInputs.cache
+D:\CS\ConsoleApp5\ConsoleDI\obj\Debug\net10.0\ConsoleDI.dll
+D:\CS\ConsoleApp5\ConsoleDI\obj\Debug\net10.0\refint\ConsoleDI.dll
+D:\CS\ConsoleApp5\ConsoleDI\obj\Debug\net10.0\ConsoleDI.pdb
+D:\CS\ConsoleApp5\ConsoleDI\obj\Debug\net10.0\ConsoleDI.genruntimeconfig.cache
+D:\CS\ConsoleApp5\ConsoleDI\obj\Debug\net10.0\ref\ConsoleDI.dll
