@@ -7,10 +7,12 @@ using System.Text;
 
 namespace ConsoleDI.Servic
 {
+    //Implement
 
     public class StudentsService : IStudentsService
     {
         private int nextId = 1; 
+        //Dependent Injection
         private readonly IStudentsRepository _repository;
         public StudentsService(IStudentsRepository repository)
         {

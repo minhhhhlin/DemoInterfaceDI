@@ -5,9 +5,10 @@ using System.Text;
 
 namespace ConsoleDI.Repository
 {
+    //Implement
     public class StudentsRepository : IStudentsRepository
     {
-        private List<Students> students = new();
+        private List<Students> students = new();//Generics
         public void Add(Students student)
         {
             students.Add(student);
@@ -21,8 +22,7 @@ namespace ConsoleDI.Repository
                 students.Remove(_student);
             }
         }
-
-        public List<Students> GetAll()
+        public List<Students> GetAll()//Generics
         {
             return students;
         }

@@ -4,6 +4,7 @@ using System.Text;
 
 namespace ConsoleDI.Servic
 {
+    //Interface
     public interface IStudentsService
     {
         void CreateStudent();

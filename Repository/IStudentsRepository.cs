@@ -5,6 +5,7 @@ using System.Text;
 
 namespace ConsoleDI.Repository
 {
+    //Interface
     public interface IStudentsRepository
     {
         List<Students> GetAll();
