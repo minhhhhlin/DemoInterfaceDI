@@ -22,7 +22,7 @@ namespace ConsoleDI.Repository
                 students.Remove(_student);
             }
         }
-        public List<Students> GetAll()//Generics
+        public List<Students> GetAll()
         {
             return students;
         }

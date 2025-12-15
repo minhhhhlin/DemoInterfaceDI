@@ -9,7 +9,7 @@ namespace ConsoleDI.Servic
 {
     //Implement
 
-    public class StudentsService : IStudentsService
+    public class StudentsService : IService
     {
         private int nextId = 1; 
         //Dependent Injection
@@ -18,7 +18,7 @@ namespace ConsoleDI.Servic
         {
             _repository = repository;
         }
-        public void CreateStudent()
+        public void Create()
         {
             Console.Write("Enter name: ");
             String name = Console.ReadLine();
@@ -28,7 +28,7 @@ namespace ConsoleDI.Servic
             Console.WriteLine("successfully!");
         }
 
-        public void DeleteStudent()
+        public void Delete()
         {
             Console.Write("Enter id: ");
             int id = int.Parse(Console.ReadLine());
@@ -42,7 +42,7 @@ namespace ConsoleDI.Servic
             Console.WriteLine("successfully!");
         }
 
-        public void ShowStudent()
+        public void Show()
         {
             var studentsList = _repository.GetAll();
             if (!studentsList.Any())
@@ -57,7 +57,7 @@ namespace ConsoleDI.Servic
             }
         }
 
-        public void UpdateStudent()
+        public void Update()
         {
             Console.Write("Enter id: ");
             int id = int.Parse(Console.ReadLine());
